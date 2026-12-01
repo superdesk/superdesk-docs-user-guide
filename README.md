@@ -107,6 +107,10 @@ Then follow [Creating and Editing Content Items](superdesk-user-guide/content-ma
 * [View and edit Availability](superdesk-user-guide/availability-management/view-and-edit-availability.md)
 * [Manage Availability](superdesk-user-guide/availability-management/manage-availability.md)
 
+#### Broadcasting: shows and rundowns
+
+* [Broadcasting: shows and rundowns](superdesk-user-guide/broadcasting-shows-and-rundowns.md)
+
 #### Reference
 
 * [Keyboard shortcuts](superdesk-user-guide/reference/keyboard-shortcuts.md)
