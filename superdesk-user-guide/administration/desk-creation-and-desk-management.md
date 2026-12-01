@@ -98,13 +98,15 @@ When you edit a stage, these options appear:
 
 **Content Expiry** sets how long items stay in this stage. It works like the desk's content expiry, with the same limit of 99999 days: above it, **Save** stays disabled. If you leave it at 0 or off, the stage uses the desk's expiry, or the system default when the desk has none.
 
-**Incoming Rule**, **Moved onto stage Rule** and **Outgoing Rule** run a macro on an item automatically:
+**Incoming Rule**, **Moved onto stage Rule** and **Outgoing Rule** run a macro on an item automatically. The rule decides when the macro runs, not the macro itself:
 
-* **Incoming Rule** runs when an item arrives in the stage, for example when it is sent, fetched or routed there.
-* **Moved onto stage Rule** runs after an item has been moved onto the stage from another stage.
-* **Outgoing Rule** runs when an item leaves the stage.
+* **Incoming Rule** runs on every item that enters the stage, whether it is sent there, fetched or duplicated, or created as an update of a published story. It runs before the move is saved, so a macro that checks the item can stop the move. This is also the rule that **Desk Routing** uses, see [Desk routing](#desk-routing).
+* **Moved onto stage Rule** runs only when an item is sent to the stage from another stage, or when a scheduled template creates an item on it. Fetching an item, duplicating it or creating an update does not trigger it. It runs after the item has arrived, so it cannot stop the move. From Superdesk 3.7, articles that Planning exports to the stage, such as a daily advisory of events, trigger it as well, see [Exporting items as an article](../superdesk-planning-component/events.md#exporting-items-as-an-article).
+* **Outgoing Rule** runs when an item leaves the stage. Like the Incoming Rule, it runs before the move is saved and can stop it.
 
-A macro can, for example, fill in a dateline, check that required fields are filled in, or convert currencies. The **Desk Routing** macro is used to close a desk, see [Desk routing](#desk-routing). Which macros you can choose depends on your installation.
+Use the **Moved onto stage Rule** for things that should happen once an item has arrived, such as publishing or exporting it automatically. Use the **Outgoing Rule** of the current stage, or the **Incoming Rule** of the next one, to keep incomplete items from moving on. The **Incoming Rule** is also the place for macros that prepare incoming content, for example by filling in metadata.
+
+A macro can, for example, fill in a dateline, check that required fields are filled in, or convert currencies. The three dropdowns offer the same list, the desk's macros except interactive ones, whether or not a macro was written to be a stage rule. There is no separate list of stage rule macros, so ask the developer who installed them which ones to use. Which macros you have depends on your installation.
 
 ### People tab
 
