@@ -140,7 +140,7 @@ Some macros are only available on certain desks. To see which macros a desk has,
 
 You can attach macros in these places:
 
-* **Desk stages**: the **Incoming Rule**, **Moved onto stage Rule** and **Outgoing Rule** of a stage run a macro when an item enters, is moved onto or leaves the stage. See [Stages tab](../desk-creation-and-desk-management.md#stages-tab).
+* **Desk stages**: the **Incoming Rule**, **Moved onto stage Rule** and **Outgoing Rule** of a stage run a macro when an item enters, is sent onto or leaves the stage. The three rules trigger on different actions and only the first and last can stop a move, see [Stages tab](../desk-creation-and-desk-management.md#stages-tab).
 * **Ingest routing**: a routing action can run a macro on ingested items. See [Ingesting News Items and Events](../../integrations-and-advanced-features/ingesting-news-items-and-events.md).
 * **Internal destinations**: a macro can run on items sent to an internal destination. See [Defining Publishing in Superdesk](../defining-publishing-in-superdesk/content-filters-and-internal-destinations.md#internal-destinations-optional).
 * **Scheduled templates**: the **Schedule Macro** runs on each item the template creates, see [Scheduled templates](#scheduled-templates).
