@@ -1,0 +1,112 @@
+[
+    {
+        "file": "whats-new-in-superdesk-3-6/send-to-preferred-desks.png",
+        "caption": "Preferred desks listed first in the Send to destination list",
+        "route": "#/profile/",
+        "user": "admin",
+        "preconditions": [
+            "Seeded newsroom (SEED.md): desks Politics, Business, World, Culture and Sports; admin is a member of all of them",
+            "Story 'Coalition unveils election budget with tax cuts for families' on Politics"
+        ],
+        "steps": [
+            "Open #/profile/ and wait for [data-test-id=\"user-details-form\"] to be visible",
+            {
+                "action": "click",
+                "target": "[data-test-id=\"page-section\"][data-test-value=\"preferences\"]"
+            },
+            {
+                "action": "click",
+                "target": ".preferences__navigation .sd-left-nav__btn",
+                "text": "Desks"
+            },
+            "wait for (h3#prefered-desks) to be visible",
+            {
+                "action": "click",
+                "target": "li.simple-list__item:has(> h3#prefered-desks) .sd-check__wrapper",
+                "text": "Politics"
+            },
+            {
+                "action": "click",
+                "target": "li.simple-list__item:has(> h3#prefered-desks) .sd-check__wrapper",
+                "text": "World"
+            },
+            {
+                "action": "click",
+                "target": ".action-bar button.btn--primary",
+                "text": "Save"
+            },
+            {
+                "action": "click",
+                "target": "[data-test-id=\"modal-confirm\"] button",
+                "text": "OK",
+                "optional": true
+            },
+            {
+                "action": "wait",
+                "target": "text=User preferences saved",
+                "state": "visible"
+            },
+            "Open #/workspace/monitoring",
+            "Open 'Coalition unveils election budget with tax cuts for families' for editing from desk 'Politics'",
+            "Click [data-test-id=\"authoring\"] [data-test-id=\"open-send-publish-pane\"]",
+            "In [data-test-id=\"interactive-actions-panel\"] click the tab with role=tab name 'Send to' inside [data-test-id=\"tabs\"]",
+            {
+                "action": "click",
+                "target": "[data-test-id=\"destination-select\"] [data-test-id=\"open-popover\"]"
+            },
+            {
+                "action": "wait",
+                "target": "[data-test-id=\"tree-select-popover\"] [data-test-id=\"options\"]",
+                "state": "visible"
+            },
+            "Do not choose a destination"
+        ],
+        "viewport": "1440x900",
+        "crop": {
+            "region": {
+                "x": 1040,
+                "y": 48,
+                "width": 400,
+                "height": 490
+            }
+        },
+        "highlight": "none",
+        "cleanup": [
+            "press Escape",
+            {
+                "action": "click",
+                "target": "[data-test-id=\"interactive-actions-panel\"] [data-test-id=\"close\"]",
+                "optional": true
+            }
+        ],
+        "notes": "Sets admin's desks:preferred preference to Politics and World through Personal preferences > Desks and saves it, then opens the Send to tab with the destination dropdown open: Politics (preselected as the first preferred desk) and World are listed first. The tree-select-popover element is a zero-height portal wrapper; wait for its options list instead. The dropdown has no group header for preferred desks, they are only sorted first. Resolving a highlight on the first two options (options > li:nth-child(1) and (2)) made the captured shot a blank dark rectangle, and so did an element crop on interactive-actions-panel, so the entry uses no highlight and a fixed region over the Send to panel (right 400 px of the 1440x900 viewport, down to just under the open list). The snapshot restore before the next run resets the preference. The outline around the two preferred desks is not a capture highlight: capture.mjs renders a blank shot when it resolves a highlight inside the open TreeSelect popover, so the styled figure was made with a hand-written highlights file, box [32, 384, 736, 140] in raw pixels (the first two option rows), passed to style.py --highlights. Re-create that file when recapturing."
+    },
+    {
+        "file": "whats-new-in-superdesk-3-6/upload-reading-metadata.png",
+        "caption": "Upload progress and Reading metadata in the Upload media window",
+        "route": "#/workspace/monitoring",
+        "user": "admin",
+        "preconditions": [
+            "Seeded newsroom (SEED.md); desk 'Culture' exists"
+        ],
+        "steps": [
+            "select desk 'Culture'",
+            "Click [data-test-id=\"content-create\"]",
+            "Click [data-test-id=\"content-create-dropdown\"] [data-test-id=\"upload-media\"]",
+            "Wait for [data-test-id=\"file-upload\"] [data-test-id=\"drag-area\"] to be visible",
+            {
+                "action": "evaluate",
+                "script": "(async () => { const mk = (name, hue) => new Promise((res) => { const c = document.createElement('canvas'); c.width = 1600; c.height = 1067; const g = c.getContext('2d'); const grd = g.createLinearGradient(0, 0, 1600, 1067); grd.addColorStop(0, 'hsl(' + hue + ',60%,60%)'); grd.addColorStop(1, 'hsl(' + (hue + 40) + ',60%,30%)'); g.fillStyle = grd; g.fillRect(0, 0, 1600, 1067); c.toBlob((b) => res(new File([b], name, {type: 'image/jpeg'})), 'image/jpeg', 0.9); }); const files = await Promise.all([mk('festival-opening-1.jpg', 200), mk('festival-opening-2.jpg', 25), mk('festival-opening-3.jpg', 140)]); const dt = new DataTransfer(); files.forEach((f) => dt.items.add(f)); document.querySelector('[data-test-id=\"file-upload\"] [data-test-id=\"drag-area\"]').dispatchEvent(new DragEvent('drop', {bubbles: true, cancelable: true, dataTransfer: dt})); })()"
+            },
+            "Wait until [data-test-id=\"file-upload\"] contains at least one [data-test-id=\"pending-upload-item\"]",
+            "Do not click Upload"
+        ],
+        "cleanup": [
+            "Click [data-test-id=\"file-upload\"] [data-test-id=\"multi-image-edit--cancel-upload\"]"
+        ],
+        "viewport": "1440x900",
+        "crop": "full",
+        "highlight": "none",
+        "notes": "Same drop as edit-media-items/upload-dialog, but the shot is taken as soon as the pending items appear, while each file still shows 'Uploading... n%' or 'Reading metadata...' (scripts/apps/archive/views/upload.html, pending-upload-item). The status is transient, so there is no sleep; re-run the shot if it was already gone. Cancel in cleanup so nothing is uploaded."
+    }
+]

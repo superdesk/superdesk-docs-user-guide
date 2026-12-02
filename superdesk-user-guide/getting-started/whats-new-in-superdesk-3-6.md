@@ -8,7 +8,7 @@ Superdesk 3.6 is a release of many smaller improvements rather than one big feat
 
 A lot of the work is under the surface. You will not see it on screen, but it matters if you run your own Superdesk, so there is a short section for that at the end of this page.
 
-<figure><img src="../../.gitbook/assets/edit-media-items/upload-dialog.png" alt="The Upload media window with three picture thumbnails, the Send to desk list and the Metadata panel" width="999"><figcaption><p>The Upload media window</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/whats-new-in-superdesk-3-6/upload-reading-metadata.png" alt="The Upload media window with three picture files, each showing Reading metadata under its file name" width="999"><figcaption><p>Each file shows its own upload status</p></figcaption></figure>
 
 ## Publishing
 
@@ -20,6 +20,8 @@ A lot of the work is under the surface. You will not see it on screen, but it ma
 * **No duplicate scheduling.** An item that is already scheduled cannot be scheduled or published a second time, and Superdesk tells you so instead of creating a duplicate. Publishing the same item twice at the same time is refused the same way.
 * **Processing time in the publish queue.** The **Publish Queue** has a **Processing time** column that shows the time from creation or ingest to transmission, and the item **Info** tab has a **Timing** block.
 * **Seconds in time pickers.** If your administrator has turned it on, the embargo and publish schedule time pickers accept seconds.
+
+<figure><img src="../../.gitbook/assets/whats-new-in-superdesk-3-6/send-to-preferred-desks.png" alt="The Send to tab with the Destination list open, Politics and World listed first as preferred desks" width="496"><figcaption><p>Preferred desks at the top of the destination list</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/defining-publishing-in-superdesk/publish-queue.png" alt="The Publish Queue with the list of transmissions and the Processing time column outlined in red" width="1105"><figcaption><p>The Processing time column in the Publish Queue</p></figcaption></figure>
 
