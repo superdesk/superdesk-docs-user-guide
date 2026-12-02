@@ -4,6 +4,7 @@
   * [Getting started](superdesk-user-guide/getting-started/README.md)
     * [Foreword](superdesk-user-guide/getting-started/foreword.md)
     * [What is Superdesk?](superdesk-user-guide/getting-started/what-is-superdesk.md)
+    * [What's new in Superdesk 3.6](superdesk-user-guide/getting-started/whats-new-in-superdesk-3-6.md)
     * [Logging in and single sign-on](superdesk-user-guide/getting-started/logging-in-and-single-sign-on.md)
   * [Navigating Superdesk](superdesk-user-guide/navigating-superdesk/README.md)
     * [Navigation](superdesk-user-guide/navigating-superdesk/navigation.md)
