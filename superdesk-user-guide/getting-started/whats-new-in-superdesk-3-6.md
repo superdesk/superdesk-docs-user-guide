@@ -18,7 +18,7 @@ A lot of the work is under the surface. You will not see it on screen, but it ma
 * **Preferred desks come first.** Your preferred desks are listed first in the **Send to** destination list, and the first one is preselected when there is no previous destination.
 * **Save and send in one click.** After you fix a validation error, one click on **Save and send** publishes the item. It used to only save it.
 * **No duplicate scheduling.** An item that is already scheduled cannot be scheduled or published a second time, and Superdesk tells you so instead of creating a duplicate. Publishing the same item twice at the same time is refused the same way.
-* **Processing time in the publish queue.** The **Publish Queue** has a **Processing time** column that shows the time from creation or ingest to transmission, and the item **Info** tab has a **Timing** block.
+* **Processing time in the publish queue.** The **Publish Queue** has a **Processing time** column that shows how long an item took from ingest to transmission, and the item **Info** tab has a **Timing** block. This helps you spot delays in ingest and autopublishing.
 * **Seconds in time pickers.** If your administrator has turned it on, the embargo and publish schedule time pickers accept seconds.
 
 <figure><img src="../../.gitbook/assets/whats-new-in-superdesk-3-6/send-to-preferred-desks.png" alt="The Send to tab with the Destination list open, Politics and World listed first as preferred desks" width="496"><figcaption><p>Preferred desks at the top of the destination list</p></figcaption></figure>
@@ -41,10 +41,9 @@ See [Edit media items](../content-management/creating-and-editing-content-items/
 
 ## Planning
 
-<figure><img src="../../.gitbook/assets/superdesk-planning-component/edit-coverages-dialog.png" alt="The Add Coverages advanced mode window with one row per coverage type" width="887"><figcaption><p>Edit Coverages opens the advanced coverage window</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/superdesk-planning-component/edit-coverages-dialog.png" alt="The Add Coverages advanced mode window with one row per coverage type" width="887"><figcaption><p>Edit Coverages opens the coverage window</p></figcaption></figure>
 
-* **Edit Coverages from the list.** **Edit Coverages** in a planning item's action menu opens the advanced coverage window with the existing coverages. You can change the desk, user, language or status, add types or remove coverages without opening the editor.
-* **A rebuilt coverage window.** The advanced coverage window has a **Language** selector per coverage that follows the planning profile languages, and choosing a desk picks its language. You can also use it with the keyboard: arrow keys move between rows and the focus is visible.
+* **Edit Coverages from the list.** **Edit Coverages** in a planning item's action menu opens the coverage window with the existing coverages. You can change the desk, user, language or status, add types or remove coverages without opening the editor. The window has a **Language** selector per coverage that follows the planning profile languages, and you can use it with the keyboard: arrow keys move between rows and the focus is visible.
 * **Previews follow the profile.** The preview panel of events, planning items, coverages and assignments uses the same field order and groups as the form, and you can collapse the groups. Linked items show as small cards, and your administrator can give the cards a shorter set of fields.
 * **Related planning items unfolded.** Your administrator can have the combined **Events and Planning** list open with related planning items already unfolded.
 * **More control over coverages.** Your administrator can stop Superdesk from setting a coverage to **Planned** automatically when a desk is assigned, and can hide **Assignment Priority** and **Coverage Provider**.
@@ -62,7 +61,7 @@ See [Editing coverages from the list](../superdesk-planning-component/planning-i
 * **The cursor stays in view.** In long articles the editor scrolls as you type, so the sticky header and toolbar do not cover the cursor.
 * **Full width keeps your changes.** Switching an article to full width and back keeps unsaved changes.
 * **Line count and reading time.** Text statistics under fields can show a line count, and your administrator can hide the reading time.
-* **Mark for user is back.** **Mark for user** is back in the authoring actions menu, and its dialog opens with the user search ready to type. This needs the Mark for user extension.
+* **Mark for user is back.** **Mark for user**, missing from the authoring actions menu since 3.5, is back, and its dialog opens with the user search ready to type. This needs the Mark for user extension.
 * **Author roles set for you.** An item started from an assignment lists you as writer, and an item fetched from ingest lists you as editor.
 * **Top bar buttons from the start.** If your administrator has turned on the custom top bar buttons (**To Desk**, **Publish**, **Publish and Continue**, **Send and duplicate**), they appear as soon as you open an item, greyed out until you can use them.
 
@@ -93,12 +92,15 @@ See [Ingesting news items and events](../integrations-and-advanced-features/inge
 
 ## If you run Superdesk yourself
 
+Much of the server work in 3.6 moved ingest and the publish queue to asynchronous processing, which is what most of the items below build on.
+
 * **Python 3.12.** Python 3.12 is now the minimum version.
 * **A separate media queue.** Media processing runs on a separate queue called `media`, so make sure a worker consumes it.
 * **Email sending rewritten.** Email sending was rewritten with the same settings. Test it after you upgrade.
 * **Retries for failed transmissions.** Failed transmissions are retried after one minute, then at growing intervals of up to two hours, for a set number of attempts.
 * **New commands.** You can restore expired published articles (`archived:unarchive`), reset the expiry for a desk (`archive:set_expiry`) and delete media files from storage (`storage:delete_gridfs_files`).
-* **Proxies, subdomains and SAML.** Export download links work behind a proxy and across subdomains, and SAML sign-in works when the API is on its own domain. Content lists exist on the server and in the Production API, and the screen arrives in 3.7.
+* **Proxies, subdomains and SAML.** Export download links work behind a proxy and across subdomains, and SAML sign-in works when the API is on its own domain.
+* **Content lists on the server.** The server and the Production API have content lists, ordered lists of published content for your website. The screen to manage them arrives in 3.7.
 
 For the full list of changes, see the [Superdesk 3.6 release notes on GitHub](https://github.com/superdesk/superdesk/releases/tag/v3.6).
 
