@@ -142,9 +142,10 @@ Once the event is saved, you see its coverages in other places too:
 
 * The event preview shows each coverage as a card, like the preview of a planning item.
 * In the list, the event row shows one icon per coverage that is due on that day. If a coverage is due on a day outside the event's dates, the event is also listed on that day.
-* **Edit Coverages** in the event's action menu changes the coverages without opening the editor (it opens the advanced mode window instead). See [Editing coverages from the list](planning-items-and-coverages.md#editing-coverages-from-the-list).
 
 <figure><img src="../../.gitbook/assets/superdesk-planning-component/event-list-coverages.png" alt="The Events only view with two events, each row showing the icons of its own coverages" width="999"><figcaption><p>Events with their own coverages in the Events only view</p></figcaption></figure>
+
+* **Edit Coverages** in the event's action menu changes the coverages without opening the editor (it opens the advanced mode window instead). See [Editing coverages from the list](planning-items-and-coverages.md#editing-coverages-from-the-list).
 
 ## Changing an event
 
@@ -242,6 +243,6 @@ When this is on:
 * Use the language buttons under **Language** to choose the main language. Lists of values, such as categories, are shown in that language.
 * Turn off **Show all language fields** to see only the fields of the main language.
 
-Coverages can have their own language too. When you assign a desk that has a default language, the coverage takes that language unless you chose one yourself.
-
 <figure><img src="../../.gitbook/assets/superdesk-planning-component/multilingual-event.png" alt="An event in the editor with the slugline and name filled in in English and German" width="434"><figcaption><p>An event with fields in two languages</p></figcaption></figure>
+
+Coverages can have their own language too. When you assign a desk that has a default language, the coverage takes that language unless you chose one yourself.

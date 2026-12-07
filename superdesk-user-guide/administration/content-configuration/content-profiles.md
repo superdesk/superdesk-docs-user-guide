@@ -37,6 +37,8 @@ Under **Content Type**, click the icon of the type you need: text, picture, audi
 ### Name the profile
 
 Enter a **Label** (at most 40 characters) and, optionally, a **Description**. The label must be unique.
+
+<figure><img src="../../../.gitbook/assets/content-configuration/add-content-profile.png" alt="The Add New Content Profile dialog with Content Type, Label and Description" width="856"><figcaption><p>Creating a content profile</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -51,8 +53,6 @@ Click **Save & Continue**. The profile is saved and opens for editing.
 A new profile is inactive. Turn on **Active**, set up the fields as described below and click **Save**. Only active profiles can be used for new items and templates.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../../.gitbook/assets/content-configuration/add-content-profile.png" alt="The Add New Content Profile dialog with Content Type, Label and Description" width="856"><figcaption><p>Creating a content profile</p></figcaption></figure>
 
 ## Editing a content profile
 

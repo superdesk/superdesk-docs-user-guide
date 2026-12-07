@@ -36,9 +36,9 @@ You can only add text items that are on a desk you are a member of. Items in you
 
 A single article can be part of several highlights. A star appears next to the article title once it is in a highlight. If it is in more than one highlight, you see a double star. The star is red while the item is within the time window of the highlight (see [Creating a highlight configuration](#creating-a-highlight-configuration)). A black star means the item is older than the window: it stays marked, but **Create** does not add it to the package.
 
-Click the star to see which highlights the item belongs to. Click **REMOVE** next to a highlight to take the item out of it.
-
 <figure><img src="../../.gitbook/assets/highlights/highlight-star.png" alt="Articles in a Monitoring list, one with a star and one with a double star next to the title" width="1480"><figcaption><p>The star shows that an article is in a highlight</p></figcaption></figure>
+
+Click the star to see which highlights the item belongs to. Click **REMOVE** next to a highlight to take the item out of it.
 
 ## Working with the items in a highlight
 
@@ -63,6 +63,8 @@ Highlights are set up in **Settings**. Not all users can do this.
 ### Open the highlight settings
 
 Open the Main menu (also called the hamburger menu), go to **Settings** and click **Highlights** under **Content config**. The **Highlights configurations** page lists the existing highlights.
+
+<figure><img src="../../.gitbook/assets/highlights/highlights-settings.png" alt="The Highlights configurations page in Settings with the Create configuration button" width="999"><figcaption><p>The Highlights configurations page</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -78,6 +80,8 @@ Click **Create configuration** at the top right of the page. The **Create highli
 * **Template**: the template used when you export a highlights package to a single article. Leave **default template** or pick a highlights template. See [Highlights templates](../administration/content-configuration/templates-macros-and-dictionaries.md#highlights-templates).
 * **Assigned desks**: tick the desks on which the highlight is available.
 * **Automatically insert items from**: **Today**, **This week** or the last few hours. This is the time window of the highlight. When you create a highlights package, only the marked items that changed within this window are added to it.
+
+<figure><img src="../../.gitbook/assets/highlights/create-highlight-configuration.png" alt="The Create highlight configuration window with Configuration name, Template, Assigned desks and Automatically insert items from" width="480"><figcaption><p>Creating a highlight configuration</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -86,10 +90,6 @@ Click **Create configuration** at the top right of the page. The **Create highli
 Click **Save**. The new highlight appears in the list.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../.gitbook/assets/highlights/highlights-settings.png" alt="The Highlights configurations page in Settings with the Create configuration button" width="999"><figcaption><p>The Highlights configurations page</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/highlights/create-highlight-configuration.png" alt="The Create highlight configuration window with Configuration name, Template, Assigned desks and Automatically insert items from" width="480"><figcaption><p>Creating a highlight configuration</p></figcaption></figure>
 
 To change or remove a highlight, hover over it in the list and click the pencil icon (**Edit configuration**) or the bin icon (**Remove configuration**).
 

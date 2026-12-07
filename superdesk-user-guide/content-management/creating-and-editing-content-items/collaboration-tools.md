@@ -60,10 +60,11 @@ A marked item shows the avatar of the marked user in lists and in the top bar of
 You can see the items marked for you in three places:
 
 * **Marked for me** in the top bar. The badge shows how many items are marked for you. Click it to see the items grouped by desk, then click an item to open it. Published items are not listed.
-* The **Marked for me** button in the Monitoring toolbar. It shows only the items on the current desk that are marked for you. See [Monitoring Tab](../../workspace-and-search/monitoring-tab.md#marked-for-me).
-* The **Marked for me** section of your Personal Space.
 
 <figure><img src="../../../.gitbook/assets/collaboration-tools/marked-for-me-dropdown.png" alt="The Marked for me menu in the top bar, listing marked items grouped by desk" width="796"><figcaption><p>Items marked for you</p></figcaption></figure>
+
+* The **Marked for me** button in the Monitoring toolbar. It shows only the items on the current desk that are marked for you. See [Monitoring Tab](../../workspace-and-search/monitoring-tab.md#marked-for-me).
+* The **Marked for me** section of your Personal Space.
 
 An item opened from the **Marked for me** menu opens read-only. Click **Edit** in its top bar to start editing, unless someone else is working on it.
 

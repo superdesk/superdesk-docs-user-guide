@@ -30,6 +30,8 @@ Find the person in the day or week view and click their name or avatar. A window
 ### Pick the date
 
 Click the date in the calendar. If the day has no entry yet, the **Edit availability** window opens. If it already has one, a short summary opens: click the pencil icon (**Edit**) to change it, or the bin icon (**Remove**) to delete it.
+
+<figure><img src="../../.gitbook/assets/availability-management/edit-other-user.png" alt="The Edit availability window open over another user's availability calendar" width="999"><figcaption><p>An availability manager edits another user's availability</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -48,8 +50,6 @@ Click **Save**.
 Superdesk records who made the change. In the user's calendar the day gets an outline, and its summary reads "Modified by" with your name and the date. This way the user can see that someone else changed their availability.
 
 The user's default schedule can be changed in the same window, with the **Manage** button next to **Availability schedule**. See [View and edit Availability](view-and-edit-availability.md).
-
-<figure><img src="../../.gitbook/assets/availability-management/edit-other-user.png" alt="The Edit availability window open over another user's availability calendar" width="999"><figcaption><p>An availability manager edits another user's availability</p></figcaption></figure>
 
 ## Monitor coverage
 

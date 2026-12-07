@@ -11,11 +11,11 @@ This section is for administrators. You find all of these settings in the **Main
 * **Highlights**: highlight lists, described on the [Highlights](../../workspace-and-search/highlights.md) page.
 * **Search Providers**: external sources users can search. See [Search providers](#search-providers) below.
 
+<figure><img src="../../../.gitbook/assets/content-configuration/settings-content-config.png" alt="The Settings page with the Content config group" width="1168"><figcaption><p>The Content config group on the Settings page</p></figcaption></figure>
+
 {% hint style="info" %}
 You only see a settings page if your user role has the matching privilege. See [For administrators](#for-administrators) at the end of this page for the list.
 {% endhint %}
-
-<figure><img src="../../../.gitbook/assets/content-configuration/settings-content-config.png" alt="The Settings page with the Content config group" width="1168"><figcaption><p>The Content config group on the Settings page</p></figcaption></figure>
 
 The other groups on the Settings page are described in [Desk Creation and Desk Management](../desk-creation-and-desk-management.md), [User Management and User Roles](../user-management-and-user-roles.md) and [Defining Publishing in Superdesk](../defining-publishing-in-superdesk/README.md).
 

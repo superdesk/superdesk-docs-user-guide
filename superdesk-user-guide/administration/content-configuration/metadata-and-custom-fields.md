@@ -61,6 +61,8 @@ Click **Save**. Then add the vocabulary to a content profile on the **Header fie
 
 To change the values of a vocabulary, hover it, click **Edit** and open the **Items** tab. Items are shown in a table with search, sorting and pages.
 
+<figure><img src="../../../.gitbook/assets/content-configuration/vocabulary-items.png" alt="The Items tab of the Categories vocabulary with name, qcode and Active columns" width="762"><figcaption><p>Editing the items of a vocabulary</p></figcaption></figure>
+
 * Click **Add Item** to add a row.
 * Fill in the columns. By default these are `name`, `qcode` (the code stored with the item) and `parent` (the qcode of the parent item, for hierarchies). Some vocabularies have other columns, such as a colour or a short name.
 * Clear the **Active** checkbox to retire an item. Inactive items are no longer offered to users.
@@ -71,8 +73,6 @@ If your Superdesk has more than one language set up, each item has an extra **Na
 Some vocabularies require a column to hold unique values. Superdesk then shows "The values should be unique for ..." and does not save until you fix it.
 
 The columns themselves come from the vocabulary's schema, which you cannot change in the dialog. To add a column, download the vocabulary's config, add the column to its `schema` and upload it again, see [Uploading and downloading configuration](#uploading-and-downloading-configuration).
-
-<figure><img src="../../../.gitbook/assets/content-configuration/vocabulary-items.png" alt="The Items tab of the Categories vocabulary with name, qcode and Active columns" width="762"><figcaption><p>Editing the items of a vocabulary</p></figcaption></figure>
 
 ### Labels
 
@@ -87,9 +87,9 @@ Hover the vocabulary and click the trash icon. The same works for custom fields 
 * If no content profile uses the vocabulary, the **Delete vocabulary?** dialog asks you to confirm. Deleting cannot be undone.
 * If one or more profiles use it, the **Cannot delete vocabulary** dialog lists those profiles. Remove the field from them first. **Go to content profiles** takes you there.
 
-The vocabularies that ship with Superdesk cannot be deleted. Their trash icon is disabled.
-
 <figure><img src="../../../.gitbook/assets/content-configuration/vocabulary-delete-blocked.png" alt="The Cannot delete vocabulary dialog listing the content profiles that use it" width="576"><figcaption><p>A vocabulary that is still used by a content profile cannot be deleted</p></figcaption></figure>
+
+The vocabularies that ship with Superdesk cannot be deleted. Their trash icon is disabled.
 
 ### Uploading and downloading configuration
 
@@ -177,6 +177,8 @@ Under **Formatting Options**, choose the formatting users can use inside the blo
 ### Write the sample content
 
 Under **Sample content**, write the text the block starts with when it is inserted, and format it with the toolbar.
+
+<figure><img src="../../../.gitbook/assets/content-configuration/custom-block.png" alt="Creating a custom block with formatting options and sample content" width="814"><figcaption><p>Defining a custom block</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -185,8 +187,6 @@ Under **Sample content**, write the text the block starts with when it is insert
 Click **Save**. Then edit the content profile, open the body field and add **custom blocks** to its **Formatting options**. Users can now insert the block from the toolbar of that field.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../../.gitbook/assets/content-configuration/custom-block.png" alt="Creating a custom block with formatting options and sample content" width="814"><figcaption><p>Defining a custom block</p></figcaption></figure>
 
 ## Languages
 

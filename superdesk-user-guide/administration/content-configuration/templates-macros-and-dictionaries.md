@@ -196,11 +196,11 @@ Click **Save**. The dictionary appears in the list with its language code in bra
 {% endstep %}
 {% endstepper %}
 
+<figure><img src="../../../.gitbook/assets/content-configuration/add-dictionary.png" alt="The Add New Dictionary dialog with Active, Dictionary name, Language code and Dictionary file" width="656"><figcaption><p>Adding a global dictionary</p></figcaption></figure>
+
 The default spellchecker keeps the words of the active dictionaries in the browser while a user works. Users who already have Superdesk open should reload the page to use a new or changed dictionary.
 
 You can have several dictionaries for the same language, for example a general one and a medical one. All active dictionaries for a language are used together. To stop using a dictionary without deleting it, edit it and turn off **Active**.
-
-<figure><img src="../../../.gitbook/assets/content-configuration/add-dictionary.png" alt="The Add New Dictionary dialog with Active, Dictionary name, Language code and Dictionary file" width="656"><figcaption><p>Adding a global dictionary</p></figcaption></figure>
 
 ## Adding and removing words
 

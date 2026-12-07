@@ -221,9 +221,9 @@ When you open an item for editing, Superdesk locks it to you. Other users see a 
 
 The lock ends when you close the item. If you need to work on an item that someone else has locked, ask them to close it. Users with the **Unlock content** privilege can click **Unlock** in the top bar (Ctrl+Shift+U) instead. An item that has never been saved cannot be unlocked by someone else.
 
-If someone unlocks your item, Superdesk tells you "This item was unlocked by" and their name. Changes you had not saved yet but that were autosaved are saved into the item at that moment, so they are not lost.
-
 <figure><img src="../../../.gitbook/assets/creating-and-editing-content-items/locked-item.png" alt="An item opened read-only with Locked by, the user's name and the Unlock button in the top bar" width="989"><figcaption><p>An item locked by another user</p></figcaption></figure>
+
+If someone unlocks your item, Superdesk tells you "This item was unlocked by" and their name. Changes you had not saved yet but that were autosaved are saved into the item at that moment, so they are not lost.
 
 ### Closing an item
 
@@ -240,9 +240,10 @@ Closing also unlocks the item, so others can work on it.
 Open the **Versions/History** widget to see what happened to the item.
 
 * The **Versions** tab lists every saved version, newest first, with its time, author, desk, stage and state. Click a version to view it. Click **revert** on an older version to make it the current text again. This creates a new version, so nothing is lost. **revert** is only offered when you have no unsaved changes.
-* The **Item history** tab is a log of events: who created, updated, moved, duplicated, fetched, spiked or published the item, and when. For published items, it also shows which subscribers received it.
 
 <figure><img src="../../../.gitbook/assets/creating-and-editing-content-items/versions-history.png" alt="The Versions/History widget with a list of versions and the revert button" width="331"><figcaption><p>The Versions tab</p></figcaption></figure>
+
+* The **Item history** tab is a log of events: who created, updated, moved, duplicated, fetched, spiked or published the item, and when. For published items, it also shows which subscribers received it.
 
 To compare two versions side by side, choose **More actions** > **Compare versions** and pick the versions from the dropdowns. This is available for items on a desk.
 

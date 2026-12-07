@@ -50,6 +50,8 @@ If your organisation uses single sign-on, you may not get this email. Log in wit
 ### Ask for a reset link
 
 On the login page, click **Forgot password?**. Type the email address of your Superdesk account in **Email** and click **Get token**.
+
+<figure><img src="../../.gitbook/assets/logging-in-and-single-sign-on/reset-password.png" alt="The reset password page with the Email field and the Get token button" width="634"><figcaption><p>Asking for a password reset link</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -75,8 +77,6 @@ If the address is not known, Superdesk says "Oops! Invalid user Email." A reset 
 
 To go back to the login page without resetting your password, click **Have password? Sign in.**
 
-<figure><img src="../../.gitbook/assets/logging-in-and-single-sign-on/reset-password.png" alt="The reset password page with the Email field and the Get token button" width="634"><figcaption><p>Asking for a password reset link</p></figcaption></figure>
-
 An administrator can also send you a reset link from your user profile. You can change your password at any time while logged in, see [Your profile and preferences](../navigating-superdesk/your-profile-and-preferences.md#changing-your-password).
 
 ## When your password expires
@@ -89,17 +89,17 @@ Superdesk keeps you logged in while you work. If you do nothing for a while, you
 
 When your session has ended, the login page appears over your work with the message "Your session has expired. Please log in again." Log in and carry on.
 
-When your session ends, Superdesk unlocks the items you had open for editing, so colleagues can work on them. For items that are not yet published, it first saves the changes it had autosaved for you. After you log in again, open the item again to carry on editing.
-
 <figure><img src="../../.gitbook/assets/logging-in-and-single-sign-on/session-expired.png" alt="The login page with the message Your session has expired. Please log in again." width="634"><figcaption><p>Logging in again after your session expired</p></figcaption></figure>
+
+When your session ends, Superdesk unlocks the items you had open for editing, so colleagues can work on them. For items that are not yet published, it first saves the changes it had autosaved for you. After you log in again, open the item again to carry on editing.
 
 ## Single sign-on
 
 With single sign-on you log in with the account you already use at your organisation, for example your Microsoft or Google work account. You do not need a separate Superdesk password. Your administrator decides which options you see. They appear under the password form, after the word "or".
 
-Single sign-on only works if Superdesk has a user with the same email address as your organisation's account. Some installations create that user automatically the first time you log in.
-
 <figure><img src="../../.gitbook/assets/logging-in-and-single-sign-on/login-sso-buttons.png" alt="The login page with the Single Sign On and Log In with Google buttons under the password form" width="634"><figcaption><p>Single sign-on buttons on the login page</p></figcaption></figure>
+
+Single sign-on only works if Superdesk has a user with the same email address as your organisation's account. Some installations create that user automatically the first time you log in.
 
 ### Your organisation's account (SAML, for example Microsoft Azure)
 

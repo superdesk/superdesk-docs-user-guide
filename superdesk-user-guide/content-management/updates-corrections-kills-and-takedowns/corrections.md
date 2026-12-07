@@ -74,6 +74,8 @@ Open the published item and click **Correct**, or choose **Publishing actions** 
 ### Work on the correction
 
 Superdesk puts the item back in the working stage of its desk with the **Correction** state and opens it for editing. The published version stays in the desk output with the **Being Corrected** state. Edit, save and close the correction as often as you need. It keeps the **Correction** state the whole time.
+
+<figure><img src="../../../.gitbook/assets/updates-corrections-kills-and-takedowns/corrections-workflow-states.png" alt="Monitoring with a story in the working stage labelled Correction and the same story in the desk output labelled Being Corrected" width="1480"><figcaption><p>A correction in the working stage and the published item being corrected in the desk output</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -88,8 +90,6 @@ Use **Send to** in the **Send to / Publish** panel to move the correction to ano
 When the correction is ready, open it, click **Send to / Publish** and go to the **Publish** tab. Click **Send correction**. The corrected version appears in the desk output with the **Corrected** state, and the earlier entry loses the **Being Corrected** state.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../../.gitbook/assets/updates-corrections-kills-and-takedowns/corrections-workflow-states.png" alt="Monitoring with a story in the working stage labelled Correction and the same story in the desk output labelled Being Corrected" width="1480"><figcaption><p>A correction in the working stage and the published item being corrected in the desk output</p></figcaption></figure>
 
 In the desk output, click the **Being Corrected** label to open the correction read-only.
 

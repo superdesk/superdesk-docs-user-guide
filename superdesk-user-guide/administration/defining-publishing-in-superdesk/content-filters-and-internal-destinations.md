@@ -10,9 +10,9 @@ To get started with Content Filters, open the Main menu and go to **Settings** >
 
 To save changes you need the **Content Filters** privilege. The entry only shows in **Settings** if your role also has **Dictionaries List Management**. See [Privileges](README.md#privileges).
 
-![](<../../../.gitbook/assets/image341 b493d9cc9472a9b1178698804e406aeb.png>)
-
 Before you can apply a Content Filter, you must first create at least one Filter Condition.
+
+![](<../../../.gitbook/assets/image341 b493d9cc9472a9b1178698804e406aeb.png>)
 
 To create a new Filter Condition, click the **Filter Conditions** tab, then click **Add New** in the top right corner. The **Add New Filter Condition** window opens.
 
@@ -27,13 +27,13 @@ To create a new Filter Condition, click the **Filter Conditions** tab, then clic
 
 To add values from a list, click the add button in the **Values** section and pick the values. To remove a value, hover over it and click the **x**. Once you have entered **Name**, **Field**, **Operator** and **Values**, click **Save**.
 
-<figure><img src="../../../.gitbook/assets/defining-publishing-in-superdesk/filter-condition-profile.png" alt="The Add New Filter Condition window with Field set to Profile, Operator in and the Story profile as value" width="814"><figcaption><p>A filter condition on the content profile</p></figcaption></figure>
-
 ### Filtering by content profile
 
 *Available since Superdesk 3.1.*
 
 The **Profile** field lets a condition match items by their content profile. The values are the enabled content profiles of your instance. For example, a condition "Profile in Story" matches only items created with the Story profile. Use it to send items of one profile to some subscribers only.
+
+<figure><img src="../../../.gitbook/assets/defining-publishing-in-superdesk/filter-condition-profile.png" alt="The Add New Filter Condition window with Field set to Profile, Operator in and the Story profile as value" width="814"><figcaption><p>A filter condition on the content profile</p></figcaption></figure>
 
 ### Keeping embargoed items from a subscriber
 
@@ -78,8 +78,6 @@ You can test the filter by copying an article GUID (from the item's information 
 The **Filter Search** tab shows which existing Content Filters contain your query Conditions and whether they are in use (and where). This helps before editing or deleting a Filter Condition.
 
 Select the **Field**, **Operator** and **Values** used to create the Condition, then click **Search**. The results show which Conditions match, which Content Filters contain them, and which Subscribers use those Content Filters.
-
-![](<../../../.gitbook/assets/image309 6b0abcbaa7bbfa066c98aaa241178db2.png>)
 
 ### Edit, test or delete an existing Content Filter
 

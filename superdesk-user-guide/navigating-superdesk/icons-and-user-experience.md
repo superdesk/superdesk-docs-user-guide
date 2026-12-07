@@ -127,9 +127,10 @@ When you open an item for editing, Superdesk locks it for you. Other users can s
 
 * **In lists**, a locked item has a red bar on its left edge.
 * **In the preview**, a notice at the top says **Locked by** and the name of the user, with the time the item was locked. If you have the item open yourself in another browser or tab, it says **Locked by you in another browser**.
-* **When you open a locked item**, it opens read-only. The editor's top bar shows the avatar of the user who has the lock and **Locked by** with their name. The **Save** button is not there.
 
 <figure><img src="../../.gitbook/assets/icons-and-user-experience/locked-item-list-and-preview.png" alt="A locked item in a Monitoring list with a red bar on its left edge, and its preview with the Locked by notice and the Unlock button" width="1480"><figcaption><p>A locked item in the list and in the preview</p></figcaption></figure>
+
+* **When you open a locked item**, it opens read-only. The editor's top bar shows the avatar of the user who has the lock and **Locked by** with their name. The **Save** button is not there.
 
 <figure><img src="../../.gitbook/assets/icons-and-user-experience/locked-item-authoring.png" alt="A locked item opened read-only, with the avatar, Locked by and the Unlock button in the editor top bar" width="778"><figcaption><p>A locked item opened read-only</p></figcaption></figure>
 

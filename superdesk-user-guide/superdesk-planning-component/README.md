@@ -114,12 +114,13 @@ Selecting several items is not available in **Events & Planning**.
 
 * **Search planning** in the toolbar searches the text of the items in the current view. Press Enter to search.
 * The filter icon opens **Advanced filters** on the left. The fields depend on the view and on your setup. Typical ones are name, slugline, category, subject, state, **Only Posted**, **Include Spiked**, **Lock State**, **Source**, dates and creation date. Events have calendars, language and location. Planning items have agendas, urgency, **Featured** and **Ad Hoc Planning** (items without an event). Both events and planning items have **Without Coverage**, **With Coverages only**, **Coverage Type** and **Coverage Assignment Status**. On events, these only appear when events can have coverages of their own. **Without Coverage** and **With Coverages only** turn each other off. Click **Search** to apply them and **Clear** to empty the panel.
+
+<figure><img src="../../.gitbook/assets/superdesk-planning-component/advanced-filters.png" alt="The Advanced filters panel open next to the planning list" width="999"><figcaption><p>Advanced filters for events</p></figcaption></figure>
+
 * While a search or filter is active, a red **Clear Filters** button appears in the toolbar. Click it to see the full list again.
 * Saved filters appear in the list filter menu under **Search Filters**.
 
 The **Language** filter is available for events by default. Your administrator can add it to the planning item and combined filters too.
-
-<figure><img src="../../.gitbook/assets/superdesk-planning-component/advanced-filters.png" alt="The Advanced filters panel open next to the planning list" width="999"><figcaption><p>Advanced filters for events</p></figcaption></figure>
 
 ## Notifications
 

@@ -165,6 +165,8 @@ Click **Annotation** in the toolbar.
 ### Write the annotation
 
 On the **New annotation** tab, choose the **Annotation Type** and write the **Annotation Body**. You can format the body text.
+
+<figure><img src="../../../.gitbook/assets/writing-and-formatting/annotation-popup.png" alt="The annotation window with the New annotation and Annotations library tabs, the type dropdown and the body" width="684"><figcaption><p>Adding an annotation</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -175,8 +177,6 @@ Click **Submit**. The annotated text is highlighted in the editor.
 {% endstepper %}
 
 Click annotated text to read the annotation, edit it or **Delete** it.
-
-<figure><img src="../../../.gitbook/assets/writing-and-formatting/annotation-popup.png" alt="The annotation window with the New annotation and Annotations library tabs, the type dropdown and the body" width="684"><figcaption><p>Adding an annotation</p></figcaption></figure>
 
 ### The Annotations Library
 
@@ -241,9 +241,9 @@ Right-click an underlined word to see:
 * **Suggestions**: click one to replace the word,
 * **Actions**: **Add to dictionary** adds the word to your personal dictionary for that language, and **Ignore word** stops marking it in this item until you close it.
 
-Some spell checkers also check grammar. Their menu shows an **Explanation** of the problem.
-
 <figure><img src="../../../.gitbook/assets/writing-and-formatting/spellchecker-menu.png" alt="A misspelled word in the body with the spell checker menu showing suggestions and the Add to dictionary and Ignore word actions" width="671"><figcaption><p>Spelling suggestions for an underlined word</p></figcaption></figure>
+
+Some spell checkers also check grammar. Their menu shows an **Explanation** of the problem.
 
 Superdesk creates your personal dictionary the first time you add a word in a language. Administrators manage the shared dictionaries in **Settings** > **Dictionaries**. See [Dictionaries and spell checking](../../administration/content-configuration/templates-macros-and-dictionaries.md#dictionaries-and-spell-checking).
 
@@ -277,9 +277,9 @@ Click **Done**.
 {% endstep %}
 {% endstepper %}
 
-Find and replace only works in the body.
-
 <figure><img src="../../../.gitbook/assets/writing-and-formatting/find-and-replace.png" alt="The Find and Replace widget with Find, Replace with, Case Sensitive and the Replace and Replace All buttons, next to a highlighted match in the body" width="540"><figcaption><p>Find and replace</p></figcaption></figure>
+
+Find and replace only works in the body.
 
 ## For administrators
 

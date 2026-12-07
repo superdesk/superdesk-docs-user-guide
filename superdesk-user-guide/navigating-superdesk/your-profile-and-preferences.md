@@ -11,9 +11,9 @@ Your avatar sits in the top-right corner of the screen. It shows your picture, o
 * **Manage profile** opens your profile page.
 * **Sign out** ends your session in this browser. See [Signing out and sessions](#signing-out-and-sessions).
 
-The bell icon to the left of your avatar opens the **Notifications** panel. A number on the bell tells you how many notifications you have not read yet. See [Icons and User Experience](icons-and-user-experience.md) for the other parts of the top bar.
-
 <figure><img src="../../.gitbook/assets/your-profile-and-preferences/user-menu.png" alt="The user menu open under the avatar, with Manage profile and Sign out" width="660"><figcaption><p>The user menu under your avatar</p></figcaption></figure>
+
+The bell icon to the left of your avatar opens the **Notifications** panel. A number on the bell tells you how many notifications you have not read yet. See [Icons and User Experience](icons-and-user-experience.md) for the other parts of the top bar.
 
 ## Your profile page
 
@@ -26,9 +26,9 @@ Click **Manage profile** in the user menu. The **My Profile** page opens. It has
 
 The **Activity Stream** on the right lists your recent actions in Superdesk, such as creating, moving and publishing items.
 
-When you change something on the **Overview** or **Personal preferences** tab, a bar with **Cancel** and **Save** appears at the top. Your changes are only kept after you click **Save**.
-
 <figure><img src="../../.gitbook/assets/your-profile-and-preferences/profile-overview.png" alt="The My Profile page on the Overview tab, with the General section and the Activity Stream" width="999"><figcaption><p>The Overview tab of your profile</p></figcaption></figure>
+
+When you change something on the **Overview** or **Personal preferences** tab, a bar with **Cancel** and **Save** appears at the top. Your changes are only kept after you click **Save**.
 
 ## Editing your details
 
@@ -55,6 +55,8 @@ Click the photo icon on your picture at the top of the **General** section. The 
 ### Choose an image
 
 Choose **Upload from computer** and drop an image in the window or select a file. You can also choose **Use a Web URL** and paste the address of an image. The image must be at least 200 x 200 pixels.
+
+<figure><img src="../../.gitbook/assets/your-profile-and-preferences/change-avatar.png" alt="The Change avatar window with Upload from computer selected" width="789"><figcaption><p>Uploading a new avatar</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -71,8 +73,6 @@ Click **Save** at the top of the page.
 {% endstepper %}
 
 To remove your picture, open the window again and click **No image**. Superdesk then shows your initials instead.
-
-<figure><img src="../../.gitbook/assets/your-profile-and-preferences/change-avatar.png" alt="The Change avatar window with Upload from computer selected" width="789"><figcaption><p>Uploading a new avatar</p></figcaption></figure>
 
 Some installations replace avatars with pictures from another system. In that case there is no photo icon and you cannot change your picture in Superdesk.
 
@@ -242,14 +242,14 @@ Under **Themes**, click **Light** or **Dark**.
 ### Save
 
 Click **Save**, and **OK** if Superdesk asks about default categories. Superdesk switches to the new theme straight away.
+
+<figure><img src="../../.gitbook/assets/your-profile-and-preferences/dark-mode.png" alt="The Monitoring view in the dark theme" width="999"><figcaption><p>Monitoring in the dark theme</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
 Your theme is stored with your profile, so it follows you to other browsers and stays after you log in again. **High Contrast** is shown but cannot be selected yet.
 
 <figure><img src="../../.gitbook/assets/your-profile-and-preferences/appearance-themes.png" alt="The Appearance section with the Light, Dark and High Contrast themes" width="736"><figcaption><p>Choosing a theme</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/your-profile-and-preferences/dark-mode.png" alt="The Monitoring view in the dark theme" width="999"><figcaption><p>Monitoring in the dark theme</p></figcaption></figure>
 
 ### Editor theme
 

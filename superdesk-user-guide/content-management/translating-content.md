@@ -35,6 +35,8 @@ Hover over the item in the list and click the three dots on the right of it to o
 Hover over **Translate**. A list of languages opens. Click the language you want to translate into.
 
 The item's current language is greyed out, because you cannot translate an item into the language it already has.
+
+<figure><img src="../../.gitbook/assets/translating-content/translate-menu.png" alt="The actions menu of a published item with Translate open and a list of languages: Nederlands, Français, English (greyed out), Deutsch, Español" width="606"><figcaption><p>Choosing the target language from the Translate menu</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -43,8 +45,6 @@ The item's current language is greyed out, because you cannot translate an item 
 Superdesk creates the translation and opens it for editing. Translate the headline, body and the other text fields, then save.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../.gitbook/assets/translating-content/translate-menu.png" alt="The actions menu of a published item with Translate open and a list of languages: Nederlands, Français, English (greyed out), Deutsch, Español" width="606"><figcaption><p>Choosing the target language from the Translate menu</p></figcaption></figure>
 
 You can translate the same item into several languages, one after the other. You can also translate an item into a language it already has a translation in, which gives you a second, separate translation.
 
@@ -142,10 +142,11 @@ Corrections are explained in [Corrections](updates-corrections-kills-and-takedow
 Every item has a language, so you can filter by it.
 
 * In **Search**, click the filter icon (**Toggle filters**) at the top left of the results, open the **Filters** tab and use the **Languages** section. It lists the languages of the items in your results, with a count next to each. Tick a language to show only those items. In local search you can also click the negate icon next to a language to leave those items out.
-* If your administrator has added it, the search parameters also have a **Language** field.
-* The list view links described above let you jump from a search result to its original or its translations.
 
 <figure><img src="../../.gitbook/assets/translating-content/search-languages-filter.png" alt="The Languages section of the search filters, listing English and Français with item counts" width="1096"><figcaption><p>Filtering search results by language</p></figcaption></figure>
+
+* If your administrator has added it, the search parameters also have a **Language** field.
+* The list view links described above let you jump from a search result to its original or its translations.
 
 See [Searching Content in Superdesk](../workspace-and-search/searching-content-in-superdesk.md) for more on search.
 
