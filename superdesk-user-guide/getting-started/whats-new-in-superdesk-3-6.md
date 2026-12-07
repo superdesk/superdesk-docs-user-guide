@@ -61,7 +61,6 @@ See [Editing coverages from the list](../superdesk-planning-component/planning-i
 * **The cursor stays in view.** In long articles the editor scrolls as you type, so the sticky header and toolbar do not cover the cursor.
 * **Full width keeps your changes.** Switching an article to full width and back keeps unsaved changes.
 * **Line count and reading time.** Text statistics under fields can show a line count, and your administrator can hide the reading time.
-* **Mark for user is back.** **Mark for user**, missing from the authoring actions menu since 3.5, is back, and its dialog opens with the user search ready to type. This needs the Mark for user extension.
 * **Author roles set for you.** An item started from an assignment lists you as writer, and an item fetched from ingest lists you as editor.
 * **Top bar buttons from the start.** If your administrator has turned on the custom top bar buttons (**To Desk**, **Publish**, **Publish and Continue**, **Send and duplicate**), they appear as soon as you open an item, greyed out until you can use them.
 
