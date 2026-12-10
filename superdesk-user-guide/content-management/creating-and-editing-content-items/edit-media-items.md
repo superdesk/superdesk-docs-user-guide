@@ -126,6 +126,8 @@ With **Original** selected, click the most important part of the picture, for ex
 ### Adjust a crop
 
 Click one of the crops in the strip below the picture. Drag and resize its frame so that it shows what you want.
+
+<figure><img src="../../../.gitbook/assets/edit-media-items/media-editor-crops.png" alt="The media editor on the Edit crops tab with the point of interest on the original and the strip of crops below" width="999"><figcaption><p>Editing crops</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -134,8 +136,6 @@ Click one of the crops in the strip below the picture. Drag and resize its frame
 Click **Save** at the top to keep your crops, or **Cancel** to go back to the previous ones. Then click **Done**.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../../.gitbook/assets/edit-media-items/media-editor-crops.png" alt="The media editor on the Edit crops tab with the point of interest on the original and the strip of crops below" width="999"><figcaption><p>Editing crops</p></figcaption></figure>
 
 If a picture is too small for a crop size, the crop is marked in red. This does not stop you from publishing; there are just fewer crops for that picture.
 

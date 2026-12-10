@@ -68,8 +68,6 @@ Fields on the **General** tab:
 * **High priority**: sends this Subscriber's items through a priority queue. Only shown when the priority queue is enabled on the server.
 * **Destinations**: see below.
 
-<figure><img src="../../../.gitbook/assets/defining-publishing-in-superdesk/subscriber-general.png" alt="The General tab of the Edit Subscriber window with the Status switch, the Start Date and End Date fields and the subscriber details" width="509"><figcaption><p>The General tab of a Subscriber</p></figcaption></figure>
-
 Sequence number settings: Transmission Sequence Numbers are a range of IDs in the Publish Queue passed to end users as part of delivered document formats. Historically used to detect transmission breaks; commonly run 1-999 or 1-9999 with a rollover. Sequence numbers usually avoid repetition within a 24-hour news cycle.
 
 ### Subscriber start and end dates
@@ -77,6 +75,8 @@ Sequence number settings: Transmission Sequence Numbers are a range of IDs in th
 *Available since Superdesk 3.1.*
 
 Use the **Start Date** and **End Date** under **Subscriber Schedule Settings** for a Subscriber that should only receive content for a set period, for example a trial or a fixed-term contract.
+
+<figure><img src="../../../.gitbook/assets/defining-publishing-in-superdesk/subscriber-general.png" alt="The General tab of the Edit Subscriber window with the Status switch, the Start Date and End Date fields and the subscriber details" width="509"><figcaption><p>The General tab of a Subscriber</p></figcaption></figure>
 
 * Both dates must be today or later; the date pickers do not offer earlier days.
 * Fill in both dates, or leave both empty. If only one is filled in, Superdesk shows "Both start and end date need to be filled in (or cleared) to save the subscriber." and does not save.
