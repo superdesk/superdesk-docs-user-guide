@@ -44,6 +44,8 @@ Agendas group planning items, for example by desk, by topic or for a special occ
 ### Open the agenda list
 
 In Planning, click **Actions** > **Manage Agendas**. The **Manage Agendas** window lists every agenda, with enabled agendas first.
+
+<figure><img src="../../.gitbook/assets/planning-administration/manage-agendas.png" alt="The Manage Agendas window with enabled and disabled agendas" width="887"><figcaption><p>Managing agendas</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -64,8 +66,6 @@ A disabled agenda is no longer offered in the planning item form. It still appea
 You cannot delete an agenda that is used by a planning item. Disable it instead.
 
 Deleting agendas is part of the **Planning - Agenda Management** privilege. The separate **Planning - Delete Agendas** privilege in User Roles has no effect.
-
-<figure><img src="../../.gitbook/assets/planning-administration/manage-agendas.png" alt="The Manage Agendas window with enabled and disabled agendas" width="887"><figcaption><p>Managing agendas</p></figcaption></figure>
 
 ## Calendars and other planning vocabularies
 
@@ -146,11 +146,11 @@ Click a field to open its details on the right. Change the options, then click *
 | Read Only, Post planning items with Event, Cancel planning items with Event | For the event **Related Plannings** field: whether users can edit linked planning items from the event, and whether posting or cancelling the event does the same to its planning items. |
 | Multilingual | See [Multilingual events and planning items](#multilingual-events-and-planning-items). |
 
+<figure><img src="../../.gitbook/assets/planning-administration/event-profile-fields.png" alt="The Manage Event Profile window with a field's details open" width="637"><figcaption><p>Editing a field in the event profile</p></figcaption></figure>
+
 Some fields are required by the system and always stay required: **Dates** for events, **Planning Date** and **Coverages** for planning items, and **Content Type** and **Scheduled** for coverages. Their details show "This field is required by the system".
 
 The event **Coverages** field is not required by the system. If you remove it from the event profile, everything about event coverages goes with it: the **Assigned to** filter and **Add to workflow** in the **Events only** view, the **Edit Coverages** action on events, and the coverage options in the **Advanced filters** panel for events (**Without Coverage**, **With Coverages only**, **Coverage Type** and **Coverage Assignment Status**).
-
-<figure><img src="../../.gitbook/assets/planning-administration/event-profile-fields.png" alt="The Manage Event Profile window with a field's details open" width="637"><figcaption><p>Editing a field in the event profile</p></figcaption></figure>
 
 ### Multilingual events and planning items
 
@@ -169,6 +169,8 @@ Open **Manage Event Profile** and go to the **Event Fields** tab. If the **Langu
 ### Make the Language field multilingual
 
 Click **Language** and tick **Multilingual**. Pick the **Languages** users can work in (at least two) and the **Default language**. Click **Apply**.
+
+<figure><img src="../../.gitbook/assets/planning-administration/multilingual-language-field.png" alt="The Language field details with Multilingual, Languages and Default language" width="637"><figcaption><p>Setting up languages on the Language field</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -185,8 +187,6 @@ Click **Save All**. In the event form, each multilingual field now has one input
 {% endstepper %}
 
 The languages come from the **Languages** vocabulary in Settings > Metadata. Coverage profiles do not have a multilingual option.
-
-<figure><img src="../../.gitbook/assets/planning-administration/multilingual-language-field.png" alt="The Language field details with Multilingual, Languages and Default language" width="637"><figcaption><p>Setting up languages on the Language field</p></figcaption></figure>
 
 ### Coverage profiles
 
@@ -224,9 +224,9 @@ Templates then appear in the Planning create menu (the plus icon) under **From t
 
 To rename or delete templates, click **Actions** > **Manage Event Templates**. You cannot change a template's content there. To change it, create a new template from an updated event and delete the old one.
 
-Only events have templates. Planning items do not.
-
 <figure><img src="../../.gitbook/assets/planning-administration/manage-event-templates.png" alt="The Manage Event Templates window" width="887"><figcaption><p>Renaming and deleting event templates</p></figcaption></figure>
+
+Only events have templates. Planning items do not.
 
 ## Event and planning filters
 
@@ -304,6 +304,8 @@ Each layout has:
 * **Label**: the name users see when they pick a layout,
 * **Download**: when ticked, the layout is offered when users download events. When not ticked, it is offered in **Export as article**.
 
+<figure><img src="../../.gitbook/assets/planning-administration/custom-layouts.png" alt="The Manage Custom Layouts window with a layout open for editing" width="887"><figcaption><p>Editing a custom layout</p></figcaption></figure>
+
 If users do not pick a layout, Superdesk uses a built-in default layout.
 
 {% hint style="warning" %}
@@ -315,8 +317,6 @@ Template Content uses the Jinja template language, with the exported items avail
 {% endhint %}
 
 The **Custom Layout** field of a scheduled export lists the layouts whose type matches the filter's item type.
-
-<figure><img src="../../.gitbook/assets/planning-administration/custom-layouts.png" alt="The Manage Custom Layouts window with a layout open for editing" width="887"><figcaption><p>Editing a custom layout</p></figcaption></figure>
 
 ## Locations
 

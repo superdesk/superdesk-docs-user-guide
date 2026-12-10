@@ -40,16 +40,17 @@ Click the **Create user** button (the plus icon) in the top-right corner. A form
 Fill in at least the required fields: **first name**, **last name**, **username** and **email**. Choose a **Role**. The other fields are optional.
 
 A username can contain letters, numbers, dashes, underscores, apostrophes and periods. It must be unique, and it cannot be changed after the user is created, so choose carefully. The email address must not belong to another user.
+
 {% endstep %}
 
 {% step %}
 ### Save
 
 Click **Save** at the top of the form. Superdesk sends the new user an email with a link to activate the account and set a password. Until they do, the user shows as pending.
-{% endstep %}
-{% endstepper %}
 
 <figure><img src="../../.gitbook/assets/user-management-and-user-roles/create-user.png" alt="The new user form with first name, last name, username, email and role" width="999"><figcaption><p>Creating a user</p></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 ### Importing users from a directory
 
@@ -101,8 +102,6 @@ On your own profile, the button is **change password**, and you need your curren
 
 There are two ways to stop someone from logging in. Both keep the user's name and username in Superdesk, so you can still find the items they worked on and the changes they made.
 
-<figure><img src="../../.gitbook/assets/user-management-and-user-roles/user-row-actions.png" alt="A row in the user list with the Disable user and Clear sessions icons shown on hover" width="1527"><figcaption><p>Actions on a user in the list</p></figcaption></figure>
-
 **Deactivate.** Open the user's profile and turn off the switch next to their status label at the top. The label changes from **active** to **inactive**. Turn it on again to reactivate the user. You cannot deactivate yourself.
 
 **Disable.** Hover over the user in the list and click the trash icon (**Disable user**), then confirm. The user is marked **disabled** and no longer appears in the default **Active** list. Their profile is kept, so you can enable them again later. This is useful for freelancers or seasonal staff who need access from time to time. To enable a disabled user, choose **Disabled** in the status filter, hover over the user and click **Enable user**.
@@ -112,6 +111,8 @@ When a user is deactivated or disabled, Superdesk ends all their sessions. When 
 ### Clearing a user's sessions
 
 Hover over a user in the list and click the skull icon (**Clear sessions**), then confirm. Superdesk logs the user out wherever they are logged in. They have to log in again to continue working.
+
+<figure><img src="../../.gitbook/assets/user-management-and-user-roles/user-row-actions.png" alt="A row in the user list with the Disable user and Clear sessions icons shown on hover" width="1527"><figcaption><p>Actions on a user in the list</p></figcaption></figure>
 
 Use it, for example, when a user left Superdesk open on a shared computer. Administrators can also clear their own sessions, which logs them out everywhere, including the current browser.
 
@@ -190,8 +191,6 @@ Superdesk has an internal repository for Media Contacts. Users with the **Contac
 
 Media Contacts save journalists and editors time. Without leaving Superdesk, users can find contact information for their sources, contributors or subscribers.
 
-![Media contacts list](<../../.gitbook/assets/image157 5851af411d771104b05a428a43fea5f4.png>)
-
 To add a contact, click the Create icon in the top-right corner of the Media Contacts pane. A pane opens on the right:
 
 ![Create media contact pane](<../../.gitbook/assets/image365 0d300092e680a667c39b6d4fefd25003.png>)
@@ -199,3 +198,5 @@ To add a contact, click the Create icon in the top-right corner of the Media Con
 * Required fields are marked with a red asterisk. Click **Save** in the top-right corner of the pane to add the contact.
 * Besides phone and email, you can add fax, Twitter, Facebook, Instagram and a street address.
 * In the Media Contacts list, clicking the mail, Twitter, Facebook or Instagram icon opens that website or your mail program.
+
+![Media contacts list](<../../.gitbook/assets/image157 5851af411d771104b05a428a43fea5f4.png>)

@@ -4,13 +4,13 @@ Desks are the basic organisational units in Superdesk. Desks are like the depart
 
 All users are assigned to a Desk, and some users are assigned to several. Your current desk is the one you have selected in the Desks menu, out of the desks you are assigned to. News items that users create, fetch, edit, spike or publish become associated with their current Desk.
 
-<figure><img src="../../.gitbook/assets/desks-and-custom-workspaces/desks-menu.png" alt="The Desks menu open, listing desks, custom workspaces and the Create new workspace button" width="670"><figcaption><p>The Desks menu</p></figcaption></figure>
-
 ## Desks menu
 
 The Desks menu is beside the Main menu button (also called the hamburger menu) in the top-left corner of the Superdesk interface. It always displays the name of the desk or workspace that you’re currently working on.
 
 Click the Desks menu to see the desks you belong to, under **DESKS**, and your custom workspaces, under **CUSTOM WORKSPACES**. Desks are displayed in blue and custom workspaces in purple. Click a desk or a workspace to switch to it. The Monitoring view, the Dashboard and the Spiked Items view all show the desk or workspace you select here.
+
+<figure><img src="../../.gitbook/assets/desks-and-custom-workspaces/desks-menu.png" alt="The Desks menu open, listing desks, custom workspaces and the Create new workspace button" width="670"><figcaption><p>The Desks menu</p></figcaption></figure>
 
 A custom workspace is your own view. It can combine stages and saved searches from several desks, so it is especially useful if you work on more than one desk or project at the same time. You can have as many custom workspaces as you like, and nobody else sees them.
 
@@ -33,6 +33,8 @@ Click **CREATE NEW WORKSPACE** at the bottom of the list.
 ### Name it
 
 In the **Create new Workspace** window, type a **Workspace name** and click **Save**. The name must be unique. The new workspace is selected straight away.
+
+<figure><img src="../../.gitbook/assets/desks-and-custom-workspaces/create-workspace.png" alt="The Create new Workspace window with the Workspace name field" width="656"><figcaption><p>Creating a custom workspace</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -41,8 +43,6 @@ In the **Create new Workspace** window, type a **Workspace name** and click **Sa
 Open the **Monitoring** view and click the gear icon (**Monitoring settings**) in the toolbar. Pick the desks, stages and saved searches you want to see. See [Monitoring Tab](monitoring-tab.md) for the details.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../.gitbook/assets/desks-and-custom-workspaces/create-workspace.png" alt="The Create new Workspace window with the Workspace name field" width="656"><figcaption><p>Creating a custom workspace</p></figcaption></figure>
 
 To rename or delete a custom workspace, select it in the Desks menu, then open the menu with three vertical dots in the Monitoring toolbar or on the Dashboard and choose **Rename workspace** or **Delete workspace**. Deleting a workspace only removes the view. The items it showed stay on their desks.
 
@@ -88,9 +88,9 @@ The buttons at the top of Personal space switch between:
 * **Sent Items**: items you created that are now on a desk.
 * **Marked for me**: items a colleague marked for you, if your Superdesk uses Mark for user.
 
-You cannot publish an item straight from your Personal space unless your administrator has allowed it. Send the item to a desk first.
-
 <figure><img src="../../.gitbook/assets/desks-and-custom-workspaces/personal-space.png" alt="Personal space with the Personal Items, Sent Items and Marked for me buttons and a list of personal items" width="1536"><figcaption><p>Personal space</p></figcaption></figure>
+
+You cannot publish an item straight from your Personal space unless your administrator has allowed it. Send the item to a desk first.
 
 ## Action menus
 

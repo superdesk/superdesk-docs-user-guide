@@ -38,6 +38,8 @@ Click the **+** button in the top-right corner of the page. A form opens on the 
 * **Style**: the colour of the notice. See [Message styles](#message-styles).
 * **Title**: a short heading, for example "Planned maintenance".
 * **Message**: the text. You can use bold, italic, underline and links.
+
+<figure><img src="../../.gitbook/assets/system-messages/new-message-form.png" alt="The Details panel with the Active, Style, Title and Message fields" width="1367"><figcaption><p>Creating a system message</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -48,8 +50,6 @@ Click **Save**. If the message is active, it appears on every user's screen.
 {% endstepper %}
 
 Keep the message short. Superdesk does not save a message longer than 200 characters. The message is stored with its formatting, and the hidden formatting code counts toward the limit, so bold, italic, underline and links leave less room for text.
-
-<figure><img src="../../.gitbook/assets/system-messages/new-message-form.png" alt="The Details panel with the Active, Style, Title and Message fields" width="1367"><figcaption><p>Creating a system message</p></figcaption></figure>
 
 There is no start or end time. A message shows while it is active, until you turn it off or remove it. To prepare a message in advance, save it without ticking **Active**, then turn it on when the time comes.
 
@@ -70,11 +70,11 @@ The names are only suggestions. Superdesk treats all styles the same way.
 
 Hover over the message in the list and click the pencil icon (**Edit**). You can also click the message to open it in the **Details** panel, then click the pencil icon there.
 
+<figure><img src="../../.gitbook/assets/system-messages/message-list.png" alt="The System Message page with a list of messages and the Edit and Remove icons" width="1450"><figcaption><p>The list of system messages</p></figcaption></figure>
+
 Change the fields and click **Save**. Users see the new version straight away.
 
 To take a message off users' screens but keep it for later, untick **Active** and save.
-
-<figure><img src="../../.gitbook/assets/system-messages/message-list.png" alt="The System Message page with a list of messages and the Edit and Remove icons" width="1450"><figcaption><p>The list of system messages</p></figcaption></figure>
 
 ## Removing a message
 

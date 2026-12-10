@@ -69,10 +69,11 @@ The fields in the **Metadata** panel come from the picture content profile your 
 Open a media item like any other item: double-click it, or choose **Edit** in its actions menu. The editor shows the media and the fields of its content profile.
 
 * A **picture** is shown with its size, for example "Original (3000 x 2000 px)". Hover over the picture to see three buttons: **Edit metadata**, **Edit image** and **Edit crops**. **Edit crops** only appears when your newsroom has crop sizes set up. The crops are shown under the picture.
-* A **video** has a player, an **Edit metadata** button and a thumbnail. Click **Select thumbnail** to choose an image file as the video's thumbnail, click the thumbnail to replace it, or remove it with its **x**.
-* An **audio** item has a player and an **Edit metadata** button.
 
 <figure><img src="../../../.gitbook/assets/edit-media-items/picture-item.png" alt="A picture item open in the editor with the Edit metadata, Edit image and Edit crops buttons over the image and the original size below it" width="534"><figcaption><p>A picture item in the editor</p></figcaption></figure>
+
+* A **video** has a player, an **Edit metadata** button and a thumbnail. Click **Select thumbnail** to choose an image file as the video's thumbnail, click the thumbnail to replace it, or remove it with its **x**.
+* An **audio** item has a player and an **Edit metadata** button.
 
 To change only the metadata of a media item without opening it, choose **Edit Media Metadata** (Ctrl+Alt+M) in its actions menu. To change the metadata of several media items at once, select them in a list and click **Edit metadata** in the action bar. The window works like the upload window, with **Save**, **Save & Close** and **Close** buttons.
 
@@ -125,6 +126,8 @@ With **Original** selected, click the most important part of the picture, for ex
 ### Adjust a crop
 
 Click one of the crops in the strip below the picture. Drag and resize its frame so that it shows what you want.
+
+<figure><img src="../../../.gitbook/assets/edit-media-items/media-editor-crops.png" alt="The media editor on the Edit crops tab with the point of interest on the original and the strip of crops below" width="999"><figcaption><p>Editing crops</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -135,8 +138,6 @@ Click **Save** at the top to keep your crops, or **Cancel** to go back to the pr
 {% endstepper %}
 
 If a picture is too small for a crop size, the crop is marked in red. This does not stop you from publishing; there are just fewer crops for that picture.
-
-<figure><img src="../../../.gitbook/assets/edit-media-items/media-editor-crops.png" alt="The media editor on the Edit crops tab with the point of interest on the original and the strip of crops below" width="999"><figcaption><p>Editing crops</p></figcaption></figure>
 
 Administrators set the crop sizes in **Settings** > **Metadata** > **Vocabularies** > **Image Crop Sizes**.
 

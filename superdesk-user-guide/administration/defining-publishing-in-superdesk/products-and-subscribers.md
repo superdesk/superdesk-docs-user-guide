@@ -6,11 +6,11 @@ Products group published items, and Subscribers receive Products at their Destin
 
 Products can be thought of as another layer of Content Filters. A Product might apply a Content Filter and further define territorial restrictions. Products can also apply the inverse of a Content Filter as a blocking filter.
 
-![](<../../../.gitbook/assets/image315 c0298f32408879642a33e7adf729f8da.png>)
-
 Access Products in the Main menu at **Settings** > **Products**. The page has two tabs: **Products** and **Product Test**.
 
 The **Products** tab lists the current Products with their type. You can search by name and filter the list by **Product Type**. Hover over a Product and click the pencil icon to edit it, or the bin icon to remove it.
+
+![](<../../../.gitbook/assets/image309 6b0abcbaa7bbfa066c98aaa241178db2.png>)
 
 Click **Add New** to create a Product. The simplest Product uses no filters: give it a name and all published content becomes part of the Product.
 
@@ -68,17 +68,15 @@ Fields on the **General** tab:
 * **High priority**: sends this Subscriber's items through a priority queue. Only shown when the priority queue is enabled on the server.
 * **Destinations**: see below.
 
-<figure><img src="../../../.gitbook/assets/defining-publishing-in-superdesk/subscriber-general.png" alt="The General tab of the Edit Subscriber window with the Status switch, the Start Date and End Date fields and the subscriber details" width="509"><figcaption><p>The General tab of a Subscriber</p></figcaption></figure>
-
 Sequence number settings: Transmission Sequence Numbers are a range of IDs in the Publish Queue passed to end users as part of delivered document formats. Historically used to detect transmission breaks; commonly run 1-999 or 1-9999 with a rollover. Sequence numbers usually avoid repetition within a 24-hour news cycle.
-
-![](<../../../.gitbook/assets/image229 90573d4e22c520faca5955c97e92a603.png>)
 
 ### Subscriber start and end dates
 
 *Available since Superdesk 3.1.*
 
 Use the **Start Date** and **End Date** under **Subscriber Schedule Settings** for a Subscriber that should only receive content for a set period, for example a trial or a fixed-term contract.
+
+<figure><img src="../../../.gitbook/assets/defining-publishing-in-superdesk/subscriber-general.png" alt="The General tab of the Edit Subscriber window with the Status switch, the Start Date and End Date fields and the subscriber details" width="509"><figcaption><p>The General tab of a Subscriber</p></figcaption></figure>
 
 * Both dates must be today or later; the date pickers do not offer earlier days.
 * Fill in both dates, or leave both empty. If only one is filled in, Superdesk shows "Both start and end date need to be filled in (or cleared) to save the subscriber." and does not save.
@@ -94,6 +92,8 @@ Destinations are the "where" in publishing. You can add multiple Destinations pe
 * **Format**: the output format (required). See [Output formats](README.md#output-formats).
 * **Preview endpoint URL**: optional. If set, editors get a **Preview** button in the **Publish** tab that shows how the item will look for this Subscriber.
 * **Delivery type**: how the formatted item is sent (required). More fields appear depending on the delivery type. See [Delivery types](README.md#delivery-types).
+
+![](<../../../.gitbook/assets/image229 90573d4e22c520faca5955c97e92a603.png>)
 
 Click **Save** in the Destination box, then **Save** at the bottom of the form. A Subscriber that only reads content through the Content API does not need a Destination.
 

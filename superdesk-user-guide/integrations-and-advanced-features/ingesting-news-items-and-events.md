@@ -24,9 +24,10 @@ Fields on the **General** tab:
 * **Provider Name**: the name of the entity providing you with this feed. It must be unique. It is not used for any type of authentication and is only a label within Superdesk.
 * **Source Name**: similar to provider name, but this is what content ingested from this source is tagged with, in the **Source** field of the article metadata. Several sources can share the same Source Name, so you can search for all their items at once.
 
-![Source name screenshot](<../../.gitbook/assets/image219 e70c8d43334ac9fd9b6b147e6fbf6b10.png>)
-
 * **Feeding Service**: how Superdesk gets the content. See [Feeding services](#feeding-services). The settings of the chosen service appear further down the form.
+
+![The Feeding Service dropdown in the Add source window](<../../.gitbook/assets/image219 e70c8d43334ac9fd9b6b147e6fbf6b10.png>)
+
 * **Feed Parser**: the format Superdesk should expect. See [Feed parsers](#feed-parsers). Some feeding services always use the same parser, or none (RSS/Atom). Then the field is not shown.
 
 ![Feed parser screenshot](<../../.gitbook/assets/image143 42ae9477af614384c4b48ad2aab67832.png>)
@@ -176,6 +177,8 @@ Click **Save**. The **Connect an account** window opens.
 ### Log in with Google
 
 Click **Log-in with GMail**, or click **Close** and do it later from the source's edit form. Google opens. Choose the account and allow Superdesk to read its email.
+
+<figure><img src="../../.gitbook/assets/ingesting-news-items-and-events/gmail-source-login.png" alt="A saved Gmail ingest source with the Log-in with GMail button and the Mailbox and Filter fields" width="824"><figcaption><p>Connecting a Gmail mailbox</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -184,8 +187,6 @@ Click **Log-in with GMail**, or click **Close** and do it later from the source'
 Back in Superdesk, the source shows the connected address in the **email** field and a **Log-out** button. Click **Save**.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../.gitbook/assets/ingesting-news-items-and-events/gmail-source-login.png" alt="A saved Gmail ingest source with the Log-in with GMail button and the Mailbox and Filter fields" width="824"><figcaption><p>Connecting a Gmail mailbox</p></figcaption></figure>
 
 ### Routing by Gmail label
 

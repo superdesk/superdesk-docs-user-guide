@@ -13,11 +13,12 @@ To make planning items visible outside Superdesk, see [Posting events and planni
 There are several ways to create a planning item:
 
 * **From scratch.** Click the plus icon in the toolbar and choose **Planning Item**. Fill in at least the **Slugline** and the **Planning Date**, add coverages and click **Create**.
+
+<figure><img src="../../.gitbook/assets/superdesk-planning-component/create-menu.png" alt="The create menu in Planning with Planning Item, Event and event templates" width="600"><figcaption><p>Creating a new item</p></figcaption></figure>
+
 * **From an event in the list.** Open the event's action menu and choose **Create Planning Item**. The new planning item is linked to the event and takes over its slugline, name, description, ed note, internal note, category, subject, place, language, location, priority and date. Calendars, contacts, files and links are not copied. This list is fixed. **Create and Open Planning Item** does the same and opens the new item in the editor.
 * **From the event editor.** See [Adding planning items from the event form](#adding-planning-items-from-the-event-form).
 * **From an article.** In Monitoring or in the editor, choose **Add to Planning** in the item's action menu. Pick an existing planning item and choose **Add to planning**, or create a new one with the plus icon. The article becomes a coverage of that planning item.
-
-<figure><img src="../../.gitbook/assets/superdesk-planning-component/create-menu.png" alt="The create menu in Planning with Planning Item, Event and event templates" width="600"><figcaption><p>Creating a new item</p></figcaption></figure>
 
 The default planning item form has these fields:
 
@@ -105,8 +106,6 @@ From the coverage's own action menu you can **Duplicate** it, **Duplicate As** a
 
 For text coverages, **Schedule an update** plans follow-up versions of the story with their own due times.
 
-<figure><img src="../../.gitbook/assets/superdesk-planning-component/planning-editor-coverage.png" alt="A planning item in the editor with a text coverage assigned to a desk and the Add to workflow switch" width="566"><figcaption><p>A coverage assigned to a desk</p></figcaption></figure>
-
 ### Assigning a coverage
 
 Every coverage that someone has to work on needs a desk.
@@ -132,6 +131,8 @@ Choose the **Assignment Priority** if it matters, then click **OK** and save the
 {% endstepper %}
 
 When you assign a desk, Superdesk sets the coverage status to **Planned**, unless your administrator turned this off. While the coverage is still a draft, you can change the desk and user with **Reassign**, or clear them with **Remove**.
+
+<figure><img src="../../.gitbook/assets/superdesk-planning-component/planning-editor-coverage.png" alt="A planning item in the editor with a text coverage assigned to a desk and the Add to workflow switch" width="566"><figcaption><p>A coverage assigned to a desk</p></figcaption></figure>
 
 Superdesk remembers the desk you pick for each coverage type. The next coverage of that type you add starts with the same desk.
 
@@ -160,9 +161,9 @@ The **coverage status** says whether you intend to cover it. The default values 
 
 The **workflow label** on each coverage card in the preview says where the work stands, for example **Draft**, **Assigned**, **In Progress**, **Completed** or **Cancelled**. A coverage you added to the workflow by hand shows **Added to workflow**. Each card shows a single label.
 
-The colour of the coverage icon in the list follows the assignment: unassigned, assigned to a desk, in the workflow, in progress, completed or cancelled. Hover over the icon to see the type, the desk and the status in words.
-
 <figure><img src="../../.gitbook/assets/superdesk-planning-component/coverage-cards.png" alt="A planning item preview with coverage cards showing their status labels" width="518"><figcaption><p>Coverage cards in the planning item preview</p></figcaption></figure>
+
+The colour of the coverage icon in the list follows the assignment: unassigned, assigned to a desk, in the workflow, in progress, completed or cancelled. Hover over the icon to see the type, the desk and the status in words.
 
 ### Editing coverages from the list
 
@@ -170,13 +171,13 @@ The colour of the coverage icon in the list follows the assignment: unassigned, 
 
 You can change the coverages of a planning item or an event without opening the editor. Choose **Edit Coverages** in the item's action menu. The **Add Coverages (advanced mode)** window opens with the existing coverages. Change the desk, user, language or status, enable more coverage types, and click **Save**.
 
+<figure><img src="../../.gitbook/assets/superdesk-planning-component/edit-coverages-dialog.png" alt="The Add Coverages advanced mode window with one row per coverage type" width="887"><figcaption><p>Editing coverages from the list</p></figcaption></figure>
+
 For events, this action is available since Superdesk 3.7. It appears only when the event profile has the **Coverages** field, and not on events that are locked or cancelled. Saving changes only the event's coverages, so linked planning items stay as they are.
 
 While the window is open, the item is locked. If another user has locked the item, Superdesk tells you that you cannot edit its coverages right now.
 
 To add a single coverage quickly, use **Add coverage** in the same menu and pick the type.
-
-<figure><img src="../../.gitbook/assets/superdesk-planning-component/edit-coverages-dialog.png" alt="The Add Coverages advanced mode window with one row per coverage type" width="887"><figcaption><p>Editing coverages from the list</p></figcaption></figure>
 
 ### Cancelling coverage and planning items
 
@@ -207,6 +208,8 @@ In Planning, click the three-dot **Actions** menu in the toolbar and choose **Fe
 ### Choose and order the stories
 
 **Available selections** lists the flagged planning items with a coverage due on that day. Click the right arrow on an item (**Add to Feature Stories**) to move it to **Currently Selected**, or the left arrow (**Remove from Feature Stories**) to move it back. Drag the items in **Currently Selected** into order of importance.
+
+<figure><img src="../../.gitbook/assets/superdesk-planning-component/featured-stories.png" alt="The Featured Stories window with available and currently selected planning items" width="1005"><figcaption><p>Managing the featured stories for one day</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -219,5 +222,3 @@ Click **Post** to send the list to your subscribers. Once posted, use **Update**
 A list can only be posted when every item in **Currently Selected** is posted. If you unpost a planning item or choose **Remove from featured stories** on it, it moves to **Selections automatically removed** and leaves the list the next time you save or update it.
 
 Only one person can edit the list at a time. If someone else has it open, you see **Featured Stories Locked**.
-
-<figure><img src="../../.gitbook/assets/superdesk-planning-component/featured-stories.png" alt="The Featured Stories window with available and currently selected planning items" width="1005"><figcaption><p>Managing the featured stories for one day</p></figcaption></figure>

@@ -36,9 +36,9 @@ You can filter the dashboard by language, by status and by task or region. The *
 
 Freelancers and correspondents find an **Availability** section in their user profile. There they turn availability on, choose their language and tasks, set a default weekly schedule and change single days in a calendar. You need the **Availability - manage own availability** privilege to see this section. See [View and edit Availability](view-and-edit-availability.md).
 
-Editors with the **Availability - manage** privilege can also change other people's availability. See [Manage Availability](manage-availability.md).
-
 <figure><img src="../../.gitbook/assets/availability-management/profile-availability.png" alt="The Availability section of the user profile with the Enabled checkbox, language, tasks and the availability calendar" width="739"><figcaption><p>The Availability section in your profile</p></figcaption></figure>
+
+Editors with the **Availability - manage** privilege can also change other people's availability. See [Manage Availability](manage-availability.md).
 
 ## Availability in the Production API
 

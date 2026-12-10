@@ -20,14 +20,14 @@ Open the Main menu (also called the hamburger menu) in the top-left corner and c
 
 The page opens with no report selected. The bar at the top holds only the report list, which reads **Select A Report** until you pick one, and the **Highcharts License** button (an info icon) on the right, which shows the license of the charting library.
 
+<figure><img src="../../.gitbook/assets/analytics/report-list.png" alt="The report list opened, showing the available reports" width="424"><figcaption><p>Choosing a report</p></figcaption></figure>
+
 When you pick a report, the report panel opens on the left and the chart area fills the rest of the page. Two more controls appear in the top bar:
 
 * the **filter** icon on the left, which opens and closes the report panel,
 * the **Report** and **Schedules** switch, if the report can be scheduled and you are allowed to schedule reports.
 
 Superdesk adds the report to the page address, so you can bookmark a report or send the link to a colleague.
-
-<figure><img src="../../.gitbook/assets/analytics/report-list.png" alt="The report list opened, showing the available reports" width="424"><figcaption><p>Choosing a report</p></figcaption></figure>
 
 ## Available reports
 

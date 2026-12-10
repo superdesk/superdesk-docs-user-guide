@@ -351,6 +351,8 @@ In Monitoring or Search, tick the checkbox of each item you want to deschedule.
 ### Deschedule
 
 Click **Deschedule** in the action bar. The action appears as soon as at least one selected item is scheduled.
+
+<figure><img src="../../.gitbook/assets/sending-scheduling-and-publishing/bulk-deschedule.png" alt="Two scheduled items selected in Monitoring with the Deschedule action in the action bar" width="1488"><figcaption><p>Descheduling several items at once</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -359,8 +361,6 @@ Click **Deschedule** in the action bar. The action appears as soon as at least o
 Superdesk asks "Do you want to deschedule articles?". Confirm, and Superdesk reports how many articles were descheduled. Items in your selection that were not scheduled are left alone.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="../../.gitbook/assets/sending-scheduling-and-publishing/bulk-deschedule.png" alt="Two scheduled items selected in Monitoring with the Deschedule action in the action bar" width="1488"><figcaption><p>Descheduling several items at once</p></figcaption></figure>
 
 ## Shortcut buttons in the top bar
 

@@ -215,9 +215,9 @@ On the target desk, the **Desk Router** widget lists under **Routed from** every
 
 Open the source desk's dashboard and click **Stop routing** in the **Desk Router** widget.
 
-Superdesk removes the marks that routing added to the desk's items. Marks that users added by hand stay.
-
 <figure><img src="../../.gitbook/assets/desk-creation-and-desk-management/desk-router-stop.png" alt="The Desk Router widget on a closed desk with the Stop routing button" width="548"><figcaption><p>Reopening a closed desk</p></figcaption></figure>
+
+Superdesk removes the marks that routing added to the desk's items. Marks that users added by hand stay.
 
 ## For administrators
 

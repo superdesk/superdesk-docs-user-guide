@@ -8,31 +8,35 @@ Superdesk 3.6 is a release of many smaller improvements rather than one big feat
 
 A lot of the work is under the surface. You will not see it on screen, but it matters if you run your own Superdesk, so there is a short section for that at the end of this page.
 
-<figure><img src="../../.gitbook/assets/whats-new-in-superdesk-3-6/upload-reading-metadata.png" alt="The Upload media window with three picture files, each showing Reading metadata under its file name" width="999"><figcaption><p>Each file shows its own upload status</p></figcaption></figure>
-
 ## Publishing
 
 <figure><img src="../../.gitbook/assets/updates-corrections-kills-and-takedowns/correction-publish-tab.png" alt="The Publish tab of the Send to / Publish panel during a correction, with the Embargo field and the Send correction button" width="361"><figcaption><p>The Publish tab during a correction</p></figcaption></figure>
 
 * **Corrections go through the Publish tab.** While you correct a published item, the **Send to / Publish** button opens the panel on the **Publish** tab with a **Send correction** button, so you can check the embargo and target before you send.
 * **Preferred desks come first.** Your preferred desks are listed first in the **Send to** destination list, and the first one is preselected when there is no previous destination.
-* **Save and send in one click.** After you fix a validation error, one click on **Save and send** publishes the item. It used to only save it.
-* **No duplicate scheduling.** An item that is already scheduled cannot be scheduled or published a second time, and Superdesk tells you so instead of creating a duplicate. Publishing the same item twice at the same time is refused the same way.
-* **Processing time in the publish queue.** The **Publish Queue** has a **Processing time** column that shows how long an item took from ingest to transmission, and the item **Info** tab has a **Timing** block. This helps you spot delays in ingest and autopublishing.
-* **Seconds in time pickers.** If your administrator has turned it on, the embargo and publish schedule time pickers accept seconds.
 
 <figure><img src="../../.gitbook/assets/whats-new-in-superdesk-3-6/send-to-preferred-desks.png" alt="The Send to tab with the Destination list open, Politics and World listed first as preferred desks" width="496"><figcaption><p>Preferred desks at the top of the destination list</p></figcaption></figure>
 
+* **Save and send in one click.** After you fix a validation error, one click on **Save and send** publishes the item. It used to only save it.
+* **No duplicate scheduling.** An item that is already scheduled cannot be scheduled or published a second time, and Superdesk tells you so instead of creating a duplicate. Publishing the same item twice at the same time is refused the same way.
+* **Processing time in the publish queue.** The **Publish Queue** has a **Processing time** column that shows how long an item took from ingest to transmission, and the item **Info** tab has a **Timing** block. This helps you spot delays in ingest and autopublishing.
+
 <figure><img src="../../.gitbook/assets/defining-publishing-in-superdesk/publish-queue.png" alt="The Publish Queue with the list of transmissions and the Processing time column outlined in red" width="1105"><figcaption><p>The Processing time column in the Publish Queue</p></figcaption></figure>
+
+* **Seconds in time pickers.** If your administrator has turned it on, the embargo and publish schedule time pickers accept seconds.
 
 See [Sending a correction from the Send to and Publish panel](../content-management/updates-corrections-kills-and-takedowns/corrections.md#sending-a-correction-from-the-send-to-and-publish-panel), [Preferred desks](../content-management/sending-scheduling-and-publishing.md#preferred-desks) and [Publish queue, legal archive and content expiry](../administration/defining-publishing-in-superdesk/publish-queue-legal-archive-and-content-expiry.md).
 
 ## Pictures and media
 
+* **Clearer uploads.** Each file shows its own progress, then **Reading metadata...** while Superdesk reads the embedded caption, byline and copyright. You can fill in metadata while renditions are still being prepared, and a failed file shows an error so you can remove it and try again.
+
+<figure><img src="../../.gitbook/assets/whats-new-in-superdesk-3-6/upload-reading-metadata.png" alt="The Upload media window with three picture files, each showing Reading metadata under its file name" width="999"><figcaption><p>Each file shows its own upload status</p></figcaption></figure>
+
+* **Open the original file.** The picture preview has an **Original** button that opens the full-size file in a new tab.
+
 <figure><img src="../../.gitbook/assets/edit-media-items/preview-original.png" alt="The preview of a picture item with the Original button above the image" width="1127"><figcaption><p>The Original button in the picture preview</p></figcaption></figure>
 
-* **Clearer uploads.** Each file shows its own progress, then **Reading metadata...** while Superdesk reads the embedded caption, byline and copyright. You can fill in metadata while renditions are still being prepared, and a failed file shows an error so you can remove it and try again.
-* **Open the original file.** The picture preview has an **Original** button that opens the full-size file in a new tab.
 * **Previews open again.** Picture previews open again from packages, monitoring widgets and inside an article, and the headline always sits at the top of a media preview.
 * **Required fields follow the profile.** Required-field checks for pictures follow the picture content profile when you upload, edit several pictures at once or edit a picture inside an article, so custom picture fields no longer cause wrong errors.
 * **Renditions keep metadata.** Renditions keep the picture's embedded metadata and orientation, and non-JPEG pictures keep their format.

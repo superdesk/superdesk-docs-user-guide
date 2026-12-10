@@ -274,11 +274,11 @@ Click **Save**.
 
 The stored API key is never shown again. When you edit a provider, the **API key** field is empty: leave it empty to keep the stored key, or type a new one to replace it. If the service cannot be reached while you edit, **Default model** becomes a text field and **Available models** is read-only, so you can still change the other fields.
 
+<figure><img src="../../.gitbook/assets/ai-features/ai-provider-form.png" alt="Editing an AI provider: Active, Name, Provider type, Base URL, API key with the stored key notice, Available models and Default model" width="999"><figcaption><p>Editing a provider and choosing its models</p></figcaption></figure>
+
 Inactive providers are marked **Inactive** in the list. To remove a provider, use the delete (bin) icon and confirm.
 
 <figure><img src="../../.gitbook/assets/ai-features/ai-providers-list.png" alt="The AI Providers settings page with two providers, one marked Inactive, and the Test connection, Edit and Delete icons" width="1504"><figcaption><p>The AI Providers settings page</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/ai-features/ai-provider-form.png" alt="Editing an AI provider: Active, Name, Provider type, Base URL, API key with the stored key notice, Available models and Default model" width="999"><figcaption><p>Editing a provider and choosing its models</p></figcaption></figure>
 
 The model fields mention AI actions. These are server-side AI tasks built on a provider. This version of Superdesk has no screen for them yet.
 
